@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "work.doingwork/shop",
+  "title": "Doing Work",
+  "description": "Free field service software for trade shops. AI agents run customers, jobs, scheduling, quotes, invoices, and Stripe payments.",
+  "version": "2026-11-01",
+  "websiteUrl": "https://doingwork.work/ai/",
+  "repository": {
+    "url": "https://github.com/doingwork-hq/doing-work-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://doingwork.work/mcp"
+    }
+  ]
+}
