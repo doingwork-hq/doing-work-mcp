@@ -1,14 +1,30 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "work.doingwork/shop",
-  "title": "Doing Work",
-  "description": "Free field service software for trade shops. AI agents run customers, jobs, scheduling, quotes, invoices, and Stripe payments.",
-  "version": "2026-11-01",
+  "title": "Field Service Business Platform by Doing Work",
+  "description": "Run a service shop by text, WhatsApp or voice. Agents handle jobs, quotes, invoices and schedules.",
+  "version": "1.0.4",
   "websiteUrl": "https://doingwork.work/ai/",
   "repository": {
     "url": "https://github.com/doingwork-hq/doing-work-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://doingwork.work/brand/connector-shop.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    },
+    {
+      "src": "https://doingwork.work/brand/connector-shop.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
